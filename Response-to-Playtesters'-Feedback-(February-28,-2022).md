@@ -1,9 +1,10 @@
+# Recap of goal
+
 I built this prototype with the hopes of understanding how the playtesters feel about the boat’s movement together with the river environment. With this information, I could develop this game further into a narrative. 
-
-
 
 # Overview 
 
+I am grateful that my playtesters provided me with so much insightful feedback. Because of the quantity of information I received, I split my reflection into categories:
 
 ### [1) Movement](https://github.com/sharon-ku/cart315-prototype2/wiki/_new#1-movement)
 ### [2) Mood](https://github.com/sharon-ku/cart315-prototype2/wiki/_new#2-mood)
